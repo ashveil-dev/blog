@@ -33,6 +33,7 @@
     "lucide-react": "^0.454.0",
     "mini-css-extract-plugin": "^2.9.2",
     "motion": "^11.11.17",
+    "msw": "^2.12.7",
     "node-html-parser": "^6.1.13",
     "normalize.css": "^8.0.1",
     "novel": "^0.5.0",
@@ -73,5 +74,10 @@
     "webpack": "^5.95.0",
     "webpack-cli": "^5.1.4",
     "webpack-dev-server": "^5.1.0"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
   }
 }

@@ -5,6 +5,18 @@ import App from './App';
 
 const queryClient = new QueryClient()
 
+async function mocking() {
+    const { worker } = await import("./mock");
+
+    await worker.start({
+        // serviceWorker: {
+        //     url: "/MatchCock/mockServiceWorker.js",
+        // },
+        onUnhandledRequest: "bypass",
+    });
+}
+mocking();
+
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
     <React.StrictMode>
         <QueryClientProvider client={queryClient}>
